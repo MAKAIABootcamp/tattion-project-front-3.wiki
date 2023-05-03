@@ -1,4 +1,4 @@
- The Technical Component of the Tattion project encompasses the various technologies and frameworks used in its development. Here are the key aspects of the Technical Component in Tattion:
+
 ## Front-end Technologies
 
 Tattion leverages the following front-end technologies:
