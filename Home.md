@@ -12,7 +12,6 @@ This wiki contains detailed information about the Tattion project. Here you will
 - [Design Thinking Component](design-thinking-component.md)
 - [Technical Component](technical-component.md)
 - [Contribution Guide](#contribution-guide)
-- [FAQs](#faqs)
 
 Thank you for your interest in Tattion!
 
