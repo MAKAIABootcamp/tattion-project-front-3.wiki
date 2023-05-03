@@ -1,4 +1,4 @@
-# Tattion Wiki - Design Thinking Component
+
 
 The Design Thinking component plays a crucial role in the development of the Tattion project. It involves a human-centered approach to problem-solving and product development. Here are the key aspects of the Design Thinking component in Tattion:
 
