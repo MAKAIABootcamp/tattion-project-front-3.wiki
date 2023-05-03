@@ -6,11 +6,6 @@
 
 This wiki contains detailed information about the Tattion project. Here you will find useful resources and documentation to help you understand and contribute to the project.
 
-## Table of Contents
-
-
-- [Design Thinking Component](design-thinking-component.md)
-- [Technical Component](technical-component.md)
 
 
 Thank you for your interest in Tattion!
