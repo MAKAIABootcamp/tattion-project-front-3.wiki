@@ -8,10 +8,10 @@ This wiki contains detailed information about the Tattion project. Here you will
 
 ## Table of Contents
 
-- [Setting up the Development Environment](#setting-up-the-development-environment)
+
 - [Design Thinking Component](design-thinking-component.md)
 - [Technical Component](technical-component.md)
-- [Contribution Guide](#contribution-guide)
+
 
 Thank you for your interest in Tattion!
 
