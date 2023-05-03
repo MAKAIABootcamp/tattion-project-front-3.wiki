@@ -77,4 +77,9 @@ The Tattion page offers the following features:
 
 ## Deployment
 
+<p align="left">
+  <img src="https://img.shields.io/badge/-Vercel-000?logo=vercel&logoColor=white" alt="Next.js" height="40">
+
 The Tattion project is deployed using Vercel, which provides a seamless and scalable hosting environment.
+</p>
+
